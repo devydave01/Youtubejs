@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Html</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Boxicons --->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header  -->
+    <header class="header">
+      <div class="hleft">
+        <button class="menu-btn" id="menu-btn" aria-label="Menu">
+          <i class="bx bx-menu"></i>
+        </button>
+        <a href="#" class="logo-link">
+          <div class="logo">
+            <i class="bx bxl-youtube"></i>
+            <span>YouTube</span><sup class="lregion">NG</sup>
+          </div>
+        </a>
+      </div>
+
+      <div class="hcenter">
+        <div class="search-container">
+          <div class="search-input-wrapper">
+            <input type="text" placeholder="Search" class="search-bar" />
+          </div>
+          <button class="search-btn" aria-label="Search">
+            <i class="bx bx-search"></i>
+          </button>
+        </div>
+        <button class="voicebtn">
+          <i class="bx bxs-microphone"></i>
+        </button>
+      </div>
+
+      <div class="hright">
+        <button class="create-btn">
+          <i class="bx bx-plus"></i>
+          <span class="create-text">Create</span>
+        </button>
+        <button class="icon-btn" aria-label="Notifications">
+          <i class="bx bx-bell"></i>
+        </button>
+        <button class="profile-btn" aria-label="Profile">
+          <img src="profile.jpg" alt="Profile" class="profile-pic" />
+        </button>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <!-- Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-section">
+          <a href="#" class="sidebar-item active">
+            <i class="bx bxs-home"></i>
+            <span>Home</span>
+          </a>
+          <a href="#" class="sidebar-item">
+            <i class="bx bx-play-circle"></i>
+            <span>Shorts</span>
+          </a>
+          <a href="#" class="sidebar-item">
+            <i class="bx bx-collection"></i>
+            <span>Subscriptions</span>
+          </a>
+        </div>
+
+        <hr class="sidebar-divider" />
+
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">You <i class="bx bx-chevron-right"></i></h3>
+          <a href="#" class="sidebar-item">
+            <i class="bx bx-history"></i>
+            <span>History</span>
+          </a>
+          <a href="#" class="sidebar-item">
+            <i class="bx bx-play"></i>
+            <span>Your videos</span>
+          </a>
+          <a href="#" class="sidebar-item">
+            <i class="bx bx-time-five"></i>
+            <span>Watch later</span>
+          </a>
+          <a href="#" class="sidebar-item">
+            <i class="bx bx-like"></i>
+            <span>Liked videos</span>
+          </a>
+        </div>
+
+        <hr class="sidebar-divider" />
+
+        <div class="sidebar-section">
+          <h3 class="sidebar-title">Subscriptions</h3>
+          <a href="#" class="sidebar-item sub-item">
+            <img src="profile.jpg" alt="Channel" class="sub-avatar" />
+            <span class="sub-name">Tech Innovators</span>
+            <span class="live-dot"></span>
+          </a>
+          <a href="#" class="sidebar-item sub-item">
+            <img src="profile.jpg" alt="Channel" class="sub-avatar" />
+            <span class="sub-name">Design Masters</span>
+          </a>
+          <a href="#" class="sidebar-item sub-item">
+            <img src="profile.jpg" alt="Channel" class="sub-avatar" />
+            <span class="sub-name">Gaming World</span>
+          </a>
+          <a href="#" class="sidebar-item sub-item">
+            <i class="bx bx-chevron-down"></i>
+            <span>Show more</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content">
+        <!-- Filter Bar -->
+        <nav class="filter-bar-container">
+          <div class="filter-bar" id="filter-bar">
+            <button class="filter-chip active">All</button>
+            <button class="filter-chip">Gaming</button>
+            <button class="filter-chip">Music</button>
+            <button class="filter-chip">Live</button>
+            <button class="filter-chip">Software Engineering</button>
+            <button class="filter-chip">UI/UX Design</button>
+            <button class="filter-chip">Podcasts</button>
+            <button class="filter-chip">Mixes</button>
+            <button class="filter-chip">Aviation</button>
+            <button class="filter-chip">Recently uploaded</button>
+            <button class="filter-chip">Watched</button>
+            <button class="filter-chip">New to you</button>
+          </div>
+          <div class="filter-fade-right"></div>
+        </nav>
+
+        <!-- Video Grid -->
+        <section class="video-grid" id="video-grid">
+          <!-- Videos using Api ,script.js -->
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
